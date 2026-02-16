@@ -1,5 +1,5 @@
 * {
-  margin: 0 auto;
+  margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
@@ -7,6 +7,9 @@
 header {
   background-color: black;
   position: relative;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
 }
 
 header h1 {
@@ -16,8 +19,7 @@ header h1 {
 }
 
 header img {
-  display: flex;
-  justify-items: center;
+  display: block;
   width: 200px;
 }
 
