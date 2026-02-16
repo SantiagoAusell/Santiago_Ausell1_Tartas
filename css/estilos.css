@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: black;
+
+}
+
+header h1 {
+    bottom: 0;
+}
+
+header img {
+    width: 300px;
+    display: flex;
+    justify-items: center;
+}
+
+nav {
+    background-color: grey;
+    display: flex;
+    position: sticky;
+}
+
+nav a {
+    transition: 1s;
+}
+
+a:hover {
+    transform: scale(1.08);
+}
+
+main {
+    background-image: url(../images/fondo.png);
+}
+
+main h1 {}
+
+.class {
+    display: flex;
+    flex-direction: column;
+}
+
+p {}
+
+article {}
